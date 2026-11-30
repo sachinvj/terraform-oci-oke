@@ -226,4 +226,4 @@ Issues and pull requests are welcome. Before submitting a pull request:
 
 ## License
 
-Add the license selected by the repository owner before publishing.
+MIT
