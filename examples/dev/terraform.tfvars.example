@@ -1,0 +1,43 @@
+region                      = "us-chicago-1"
+compartment_id              = "ocid1.compartment.oc1..REPLACE_ME"
+cluster_name                = "example-dev-oke"
+vcn_id                      = "ocid1.vcn.oc1..REPLACE_ME"
+kubernetes_version          = "REPLACE_WITH_SUPPORTED_VERSION"
+control_plane_subnet_id     = "ocid1.subnet.oc1..REPLACE_ME"
+control_plane_is_public     = false
+control_plane_nsg_ids       = []
+service_lb_subnet_ids       = ["ocid1.subnet.oc1..REPLACE_ME"]
+cni_type                    = "OCI_VCN_IP_NATIVE"
+pod_subnet_ids              = ["ocid1.subnet.oc1..REPLACE_ME"]
+pod_nsg_ids                 = []
+node_nsg_ids                = []
+max_pods_per_node           = 31
+node_pool_name              = "example-dev-workers"
+node_pool_size              = 2
+node_shape                  = "VM.Standard.E5.Flex"
+node_shape_config = {
+  ocpus         = 2
+  memory_in_gbs = 16
+}
+node_image_id       = "ocid1.image.oc1..REPLACE_ME"
+ssh_public_key_path = "~/.ssh/oke.pub"
+node_placements = [
+  {
+    availability_domain = "REPLACE_WITH_AD_NAME"
+    subnet_id           = "ocid1.subnet.oc1..REPLACE_ME"
+  }
+]
+initial_node_labels = {
+  environment = "dev"
+  workload    = "general"
+}
+cluster_addons = {
+  CertManager = {
+    remove_addon_resources_on_delete = true
+  }
+}
+freeform_tags = {
+  Environment = "dev"
+  ManagedBy   = "Terraform"
+}
+defined_tags = {}

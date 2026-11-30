@@ -1,0 +1,30 @@
+# Terraform working directories and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Local variable files and secrets
+*.tfvars
+!*.tfvars.example
+*.auto.tfvars
+*.auto.tfvars.json
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Editor / OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
