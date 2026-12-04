@@ -2,6 +2,7 @@
 /*
 oci iam availability-domain list --compartment-id <COMPARTMENT_OCID> \
  --region us-chicago-1 --output table
+ 
 oci compute image list \
   --region ap-melbourne-1
   --compartment-id <TENANCY_OCID> \
@@ -10,6 +11,12 @@ oci compute image list \
   --shape "VM.Standard.E5.Flex" \
   --all \
   --query 'data[].{Name:"display-name",ID:id}' \
+  --output table
+
+ oci ce node-pool-options get \
+  --node-pool-option-id all \
+  --region ap-melbourne-1 \
+  --query 'data.sources[].{Name:"source-name",ImageOCID:"image-id",Type:"source-type"}' \
   --output table
 
 */
