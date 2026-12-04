@@ -41,7 +41,7 @@ resource "oci_containerengine_node_pool" "this" {
   name               = var.node_pool_name
   kubernetes_version = var.kubernetes_version
   node_shape         = var.node_shape
-  ssh_public_key     = var.ssh_public_key
+  ssh_public_key = trimspace(file(pathexpand(var.ssh_public_key)))
 
   node_source_details {
     image_id    = var.node_image_id
