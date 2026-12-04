@@ -32,6 +32,10 @@ resource "oci_containerengine_cluster" "this" {
       condition     = trimspace(var.control_plane_subnet_id) != ""
       error_message = "control_plane_subnet_id must be a non-empty subnet OCID."
     }
+    ignore_changes = [
+      defined_tags["Oracle-Tags.CreatedBy"],
+      defined_tags["Oracle-Tags.CreatedOn"]
+    ]
   }
 }
 
@@ -41,7 +45,7 @@ resource "oci_containerengine_node_pool" "this" {
   name               = var.node_pool_name
   kubernetes_version = var.kubernetes_version
   node_shape         = var.node_shape
-  ssh_public_key = trimspace(file(pathexpand(var.ssh_public_key)))
+  ssh_public_key     = trimspace(file(pathexpand(var.ssh_public_key)))
 
   node_source_details {
     image_id    = var.node_image_id
@@ -92,6 +96,12 @@ resource "oci_containerengine_node_pool" "this" {
 
   freeform_tags = var.freeform_tags
   defined_tags  = var.defined_tags
+  lifecycle {
+    ignore_changes = [
+      defined_tags["Oracle-Tags.CreatedBy"],
+      defined_tags["Oracle-Tags.CreatedOn"]
+    ]
+  }
 }
 
 resource "oci_containerengine_addon" "this" {
