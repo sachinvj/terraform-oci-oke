@@ -1,3 +1,24 @@
+
+/*
+oci iam availability-domain list --compartment-id <COMPARTMENT_OCID> \
+ --region us-chicago-1 --output table
+oci compute image list \
+  --region ap-melbourne-1
+  --compartment-id <TENANCY_OCID> \
+  --operating-system "Oracle Linux" \
+  --operating-system-version "9" \
+  --shape "VM.Standard.E5.Flex" \
+  --all \
+  --query 'data[].{Name:"display-name",ID:id}' \
+  --output table
+
+*/
+
+variable "region" {
+  description = "OCI region where the OKE cluster and node pool will be created."
+  type        = string
+}
+
 variable "compartment_id" {
   description = "OCID of the compartment where the OKE cluster and node pool will be created."
   type        = string
@@ -38,6 +59,7 @@ variable "control_plane_nsg_ids" {
   type        = list(string)
   default     = []
 }
+
 
 variable "service_lb_subnet_ids" {
   description = "Subnet OCIDs used by OCI service load balancers."
