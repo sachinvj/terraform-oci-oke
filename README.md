@@ -146,7 +146,7 @@ your target values.
 ``` bash
 oci iam availability-domain list \
   --compartment-id <COMPARTMENT_OCID> \
-  --region us-chicago-1 \
+  --region ap-melbourne-1 \
   --output table
 ```
 
