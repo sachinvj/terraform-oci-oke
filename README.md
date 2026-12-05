@@ -360,6 +360,14 @@ Issues and pull requests are welcome. Before submitting a pull request:
 5.  Never commit Terraform state, credentials, private keys, real
     environment tfvars, or `.terraform/` directories.
 
+**## Support
+
+For support, questions, or help using this Terraform OCI OKE module, please contact:
+
+**Email:** [sacn_sharma@yahoo.com](mailto:sacn_sharma@yahoo.com)
+
+Issues and pull requests are also welcome through the GitHub repository.
+
 ## License
 
 MIT
