@@ -306,8 +306,10 @@ provider "oci" {
                               map                                         
 
   `freeform_tags`             Freeform tags                            No `{}`
-
+  
   `defined_tags`              Defined tags                             No `{}`
+
+  
   ---------------------------------------------------------------------------------------------
 
 ## Outputs
