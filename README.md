@@ -94,6 +94,28 @@ module "oke" {
     ManagedBy   = "Terraform"
   }
 }
+
+Please Note 
+
+For a region with multiple Availability Domains, add one placement
+for each AD where you want worker nodes to run. This Chicago example
+uses three ADs; use the exact names returned by the OCI CLI.
+example.
+
+  node_placements = [
+    {
+      availability_domain = "GjaU:US-CHICAGO-1-AD-1"
+      subnet_id           = var.oke_worker_subnet_id
+    },
+    {
+      availability_domain = "GjaU:US-CHICAGO-1-AD-2"
+      subnet_id           = var.oke_worker_subnet_id
+    },
+    {
+      availability_domain = "GjaU:US-CHICAGO-1-AD-3"
+      subnet_id           = var.oke_worker_subnet_id
+    }
+  ]
 ```
 
 See [`examples/dev`](examples/dev) for a complete caller configuration
