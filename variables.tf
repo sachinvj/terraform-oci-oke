@@ -24,6 +24,7 @@ oci compute image list \
 variable "region" {
   description = "OCI region where the OKE cluster and node pool will be created."
   type        = string
+  default     = "ap-melbourne-1"
 }
 
 variable "compartment_id" {
