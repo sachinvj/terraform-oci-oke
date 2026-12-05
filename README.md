@@ -94,7 +94,7 @@ module "oke" {
     ManagedBy   = "Terraform"
   }
 }
-
+```
 Please Note 
 
 For a region with multiple Availability Domains, add one placement
@@ -116,8 +116,7 @@ example.
       subnet_id           = var.oke_worker_subnet_id
     }
   ]
-```
-
+  
 See [`examples/dev`](examples/dev) for a complete caller configuration
 and example variables file.
 
