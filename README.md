@@ -96,8 +96,6 @@ module "oke" {
 }
 ```
 
-Please Note 
-
 For a region with multiple Availability Domains, add one placement
 for each AD where you want worker nodes to run. This Chicago example
 uses three ADs; use the exact names returned by the OCI CLI.
