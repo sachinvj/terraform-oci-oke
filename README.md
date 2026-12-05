@@ -313,14 +313,16 @@ provider "oci" {
 
 ## Outputs
 
-  Name                  Description
-  --------------------- -------------------------------------
-  `cluster_id`          OKE cluster OCID
-  `cluster_name`        OKE cluster name
-  `cluster_endpoints`   Kubernetes API endpoint information
-  `node_pool_id`        Managed node pool OCID
-  `node_pool_name`      Managed node pool name
-  `addon_ids`           Map of add-on names to resource IDs
+The following outputs are exposed by the module:
+
+| Name                | Description                              |
+|---------------------|------------------------------------------|
+| `cluster_id`        | OKE cluster OCID                         |
+| `cluster_name`      | OKE cluster name                         |
+| `cluster_endpoints` | Kubernetes API endpoint information      |
+| `node_pool_id`      | Managed node pool OCID                   |
+| `node_pool_name`    | Managed node pool name                   |
+| `addon_ids`         | Map of add-on names to resource IDs      |
 
 ## Deploy the example
 
