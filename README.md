@@ -234,82 +234,37 @@ provider "oci" {
 
 ## Inputs
 
-  ---------------------------------------------------------------------------------------------
-  Name                        Description                        Required Default
-  --------------------------- --------------------- --------------------- ---------------------
-  `compartment_id`            Compartment OCID                        Yes ---
+The following table describes the input variables supported by this module.
 
-  `cluster_name`              OKE cluster name                        Yes ---
-
-  `vcn_id`                    Existing VCN OCID                       Yes ---
-
-  `kubernetes_version`        Supported OKE                           Yes ---
-                              Kubernetes version                          
-
-  `control_plane_subnet_id`   Control-plane subnet                    Yes ---
-                              OCID                                        
-
-  `control_plane_is_public`   Public API endpoint                      No `false`
-                              toggle                                      
-
-  `control_plane_nsg_ids`     Control-plane NSG                        No `[]`
-                              OCIDs                                       
-
-  `service_lb_subnet_ids`     Service load-balancer                    No `[]`
-                              subnet OCIDs                                
-
-  `pods_cidr`                 Cluster pod CIDR                         No `10.244.0.0/16`
-
-  `services_cidr`             Kubernetes service                       No `10.96.0.0/16`
-                              CIDR                                        
-
-  `cluster_type`              `BASIC_CLUSTER` or                       No `ENHANCED_CLUSTER`
-                              `ENHANCED_CLUSTER`                          
-
-  `cni_type`                  `OCI_VCN_IP_NATIVE`                      No `OCI_VCN_IP_NATIVE`
-                              or `FLANNEL_OVERLAY`                        
-
-  `pod_subnet_ids`            VCN-native pod subnet    For VCN-native CNI `[]`
-                              OCIDs                                       
-
-  `pod_nsg_ids`               Pod NSG OCIDs                            No `[]`
-
-  `node_nsg_ids`              Worker node VNIC NSG                     No `[]`
-                              OCIDs                                       
-
-  `max_pods_per_node`         Maximum pods per                         No `31`
-                              worker                                      
-
-  `node_pool_name`            Managed node pool                       Yes ---
-                              name                                        
-
-  `node_pool_size`            Desired worker count                     No `2`
-
-  `node_shape`                Worker compute shape                    Yes ---
-
-  `node_shape_config`         OCPU and memory for                      No `null`
-                              flexible shapes                             
-
-  `node_image_id`             Compatible worker                       Yes ---
-                              image OCID                                  
-
-  `ssh_public_key`            Worker node SSH                         Yes ---
-                              public key                                  
-
-  `node_placements`           AD and worker subnet                    Yes ---
-                              placement list                              
-
-  `initial_node_labels`       Initial Kubernetes                       No `{}`
-                              node labels                                 
-
-  `cluster_addons`            Optional OKE add-ons                     No `{}`
-                              map                                         
-
-  `freeform_tags`             Freeform tags                            No `{}`
-  
-  `defined_tags`              Defined tags                             No `{}`
-
-  ----------------------------------------------------------------------------------------------
+| Name | Description | Required | Default |
+|---|---|---|---|
+| `compartment_id` | OCI Compartment OCID | Yes | — |
+| `cluster_name` | OKE cluster name | Yes | — |
+| `vcn_id` | Existing VCN OCID | Yes | — |
+| `kubernetes_version` | Supported OKE Kubernetes version | Yes | — |
+| `control_plane_subnet_id` | Control-plane subnet OCID | Yes | — |
+| `control_plane_is_public` | Enable public Kubernetes API endpoint | No | `false` |
+| `control_plane_nsg_ids` | Control-plane NSG OCIDs | No | `[]` |
+| `service_lb_subnet_ids` | Service load balancer subnet OCIDs | No | `[]` |
+| `pods_cidr` | Cluster pod CIDR (Flannel Overlay) | No | `10.244.0.0/16` |
+| `services_cidr` | Kubernetes service CIDR | No | `10.96.0.0/16` |
+| `cluster_type` | `BASIC_CLUSTER` or `ENHANCED_CLUSTER` | No | `ENHANCED_CLUSTER` |
+| `cni_type` | `OCI_VCN_IP_NATIVE` or `FLANNEL_OVERLAY` | No | `OCI_VCN_IP_NATIVE` |
+| `pod_subnet_ids` | VCN-native pod subnet OCIDs | Conditional | `[]` |
+| `pod_nsg_ids` | Pod NSG OCIDs | No | `[]` |
+| `node_nsg_ids` | Worker node VNIC NSG OCIDs | No | `[]` |
+| `max_pods_per_node` | Maximum pods per worker node | No | `31` |
+| `node_pool_name` | Managed node pool name | Yes | — |
+| `node_pool_size` | Desired number of worker nodes | No | `2` |
+| `node_shape` | Worker compute shape | Yes | — |
+| `node_shape_config` | OCPU and memory configuration for flexible shapes | No | `null` |
+| `node_image_id` | OKE-compatible worker image OCID | Yes | — |
+| `ssh_public_key` | Worker node SSH public key | Yes | — |
+| `node_placements` | Availability Domain and worker subnet placement configuration | Yes | — |
+| `initial_node_labels` | Initial Kubernetes worker node labels | No | `{}` |
+| `cluster_addons` | Optional OKE-managed add-ons configuration | No | `{}` |
+| `freeform_tags` | OCI freeform tags | No | `{}` |
+| `defined_tags` | OCI defined tags | No | `{}` |
 
 ## Outputs
 
