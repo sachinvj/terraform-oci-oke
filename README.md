@@ -35,7 +35,7 @@ Configure both in the calling root module.
 
 ``` hcl
 module "oke" {
-  source = "git::https://github.com/YOUR_ORG/terraform-oci-oke.git?ref=v1.0.0"
+  source = "git::https://github.com/sachinvj/terraform-oci-oke.git?ref=v1.0.0"
 
   compartment_id          = var.compartment_id
   cluster_name            = "example-oke"
