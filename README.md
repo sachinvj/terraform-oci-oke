@@ -322,10 +322,9 @@ Issues and pull requests are welcome. Before submitting a pull request:
 ## Author & Support
 For support, questions, or help using this Terraform OCI OKE module, please contact:
 
-**Sachin Sharma**
-
-Linux & Cloud Infrastructure Architect
-Email: [sacn_sharma@yahoo.com](mailto:sacn_sharma@yahoo.com)
+**Sachin Sharma**  
+Linux & Cloud Infrastructure Architect  
+Email: [sacn_sharma@yahoo.com](mailto:sacn_sharma@yahoo.com)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-sharma-71542a1b7/)
 
 ## License
