@@ -318,13 +318,16 @@ Issues and pull requests are welcome. Before submitting a pull request:
 5.  Never commit Terraform state, credentials, private keys, real
     environment tfvars, or `.terraform/` directories.
 
-## Support
 
+## Author & Support
 For support, questions, or help using this Terraform OCI OKE module, please contact:
+
+**Sachin Sharma**
+Linux & Cloud Infrastructure Architect
 
 Email: [sacn_sharma@yahoo.com](mailto:sacn_sharma@yahoo.com)
 
-Issues and pull requests are also welcome through the GitHub repository.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-sharma-71542a1b7/)
 
 ## License
 
