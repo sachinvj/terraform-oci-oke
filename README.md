@@ -323,6 +323,7 @@ Issues and pull requests are welcome. Before submitting a pull request:
 For support, questions, or help using this Terraform OCI OKE module, please contact:
 
 **Sachin Sharma**
+
 Linux & Cloud Infrastructure Architect
 
 Email: [sacn_sharma@yahoo.com](mailto:sacn_sharma@yahoo.com)
